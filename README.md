@@ -3,7 +3,7 @@
 Inspired by XKCD’s *Congress* (https://xkcd.com/1127/), I was interested in
 what the house and senate look like in the years since it was published (2012).
 
-## Prompt
+## Initial Prompt
 
 The script was written by ChatGPT 6.2.  This prompt was backprompted from a
 longer conversation that also provided the data for `Hall_members.csv` and
